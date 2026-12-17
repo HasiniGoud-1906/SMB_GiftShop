@@ -1,0 +1,2598 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Giftora | Make Every Moment Special</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+:root {
+    --pink: #e982a7;
+    --dark-pink: #c94f7e;
+    --lavender: #b7a4df;
+    --cream: #fff8f1;
+    --dark: #342a38;
+    --muted: #827984;
+    --white: #ffffff;
+    --shadow: 0 10px 35px rgba(80,40,70,.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--dark);
+    background: #fffdfc;
+    overflow-x: hidden;
+}
+
+button, input, select {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: auto;
+}
+
+.section {
+    padding: 85px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 42px);
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: var(--muted);
+}
+
+.pink {
+    color: var(--dark-pink);
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 27px;
+    border-radius: 30px;
+    background: var(--pink);
+    color: white;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--dark-pink);
+    transform: translateY(-3px);
+    box-shadow: var(--shadow);
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--dark-pink);
+    border: 1.5px solid var(--pink);
+}
+
+.btn-outline:hover {
+    color: white;
+}
+
+.announcement {
+    background: #382b3d;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+/* NAVBAR */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.96);
+    box-shadow: 0 3px 20px rgba(0,0,0,.04);
+}
+
+.navbar {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    font-weight: 700;
+    color: var(--dark-pink);
+}
+
+.logo span {
+    color: var(--lavender);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--dark-pink);
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-btn {
+    background: transparent;
+    color: var(--dark);
+    font-size: 19px;
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -9px;
+    right: -10px;
+    background: var(--dark-pink);
+    color: white;
+    font-size: 10px;
+    width: 17px;
+    height: 17px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 570px;
+    background:
+    linear-gradient(90deg,rgba(255,245,247,.96),rgba(255,245,247,.5)),
+    url('https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=1800') center/cover;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 580px;
+    animation: slideUp 1s ease;
+}
+
+.hero-content .tag {
+    color: var(--dark-pink);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 72px);
+    line-height: 1.12;
+    margin: 20px 0;
+}
+
+.hero p {
+    color: #655b65;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+@keyframes slideUp {
+    from {opacity:0;transform:translateY(30px)}
+    to {opacity:1;transform:translateY(0)}
+}
+
+/* CATEGORIES */
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 22px;
+}
+
+.category-card {
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    height: 210px;
+    cursor: pointer;
+    box-shadow: var(--shadow);
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(transparent,rgba(35,20,35,.75));
+}
+
+.category-name {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+    z-index: 2;
+}
+
+.category-name i {
+    margin-right: 6px;
+}
+
+.category-name h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+/* PRODUCTS */
+
+.shop-controls {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #eee;
+    border-radius: 30px;
+    padding: 11px 18px;
+    width: 280px;
+    background: white;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding-left: 10px;
+}
+
+select {
+    border: 1px solid #eee;
+    padding: 12px 18px;
+    border-radius: 25px;
+    outline: none;
+    background: white;
+    color: var(--dark);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 25px rgba(0,0,0,.05);
+    transition: .3s;
+    position: relative;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.product-image {
+    height: 245px;
+    overflow: hidden;
+    position: relative;
+    background: #f8edf2;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s;
+}
+
+.product-card:hover .product-image img {
+    transform: scale(1.08);
+}
+
+.discount {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--dark-pink);
+    color: white;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.product-icons {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.product-icons button {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: white;
+    color: var(--dark);
+    box-shadow: var(--shadow);
+    transition: .2s;
+}
+
+.product-icons button:hover,
+.product-icons button.active {
+    background: var(--pink);
+    color: white;
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.rating {
+    color: #f4b544;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.price {
+    margin-bottom: 15px;
+    font-weight: 800;
+    font-size: 18px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #aaa;
+    font-size: 13px;
+    margin-left: 7px;
+    font-weight: 400;
+}
+
+.add-btn {
+    width: 100%;
+    padding: 11px;
+    background: #fce9f0;
+    color: var(--dark-pink);
+    border-radius: 9px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.add-btn:hover {
+    background: var(--pink);
+    color: white;
+}
+
+.no-products {
+    grid-column: 1/-1;
+    text-align: center;
+    padding: 50px;
+    color: var(--muted);
+}
+
+/* OFFER */
+
+.offer {
+    background: linear-gradient(110deg,#e8d8f7,#f9d9e5);
+    padding: 70px 20px;
+    text-align: center;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+}
+
+.offer h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(32px,5vw,48px);
+    margin: 15px 0;
+}
+
+.offer p {
+    margin-bottom: 22px;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.time-box {
+    background: white;
+    border-radius: 12px;
+    padding: 13px 20px;
+    min-width: 65px;
+    box-shadow: var(--shadow);
+}
+
+.time-box strong {
+    display: block;
+    font-size: 23px;
+    color: var(--dark-pink);
+}
+
+.time-box span {
+    font-size: 11px;
+}
+
+/* PERSONALIZED */
+
+.personalized {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.personalized img {
+    height: 430px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+.personalized h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 43px;
+    margin: 15px 0;
+}
+
+.personalized p {
+    line-height: 1.8;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.personal-list {
+    list-style: none;
+    margin: 20px 0;
+}
+
+.personal-list li {
+    padding: 9px 0;
+}
+
+.personal-list i {
+    color: var(--dark-pink);
+    margin-right: 10px;
+}
+
+/* WHY US */
+
+.why-section {
+    background: var(--cream);
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+.feature {
+    background: white;
+    padding: 30px;
+    border-radius: 17px;
+    text-align: center;
+    transition: .3s;
+}
+
+.feature:hover {
+    transform: translateY(-6px);
+}
+
+.feature i {
+    font-size: 32px;
+    color: var(--dark-pink);
+    margin-bottom: 17px;
+}
+
+.feature h3 {
+    margin-bottom: 10px;
+}
+
+.feature p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* REVIEWS */
+
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.review-card {
+    padding: 28px;
+    border-radius: 18px;
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.review-user {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-bottom: 17px;
+}
+
+.review-user img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.review-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    background: linear-gradient(110deg,#f7dce8,#e6ddf8);
+    padding: 60px 20px;
+    text-align: center;
+    border-radius: 25px;
+}
+
+.newsletter h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.newsletter p {
+    color: #716474;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 480px;
+    margin: auto;
+    background: white;
+    border-radius: 35px;
+    padding: 6px;
+}
+
+.newsletter-form input {
+    border: none;
+    outline: none;
+    padding: 12px 18px;
+    flex: 1;
+    min-width: 0;
+    background: transparent;
+}
+
+.newsletter-form button {
+    border-radius: 30px;
+    background: var(--dark-pink);
+    color: white;
+    padding: 12px 22px;
+    font-weight: bold;
+}
+
+#newsletterMessage {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    background: #33283a;
+    color: white;
+    padding: 65px 0 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.3fr;
+    gap: 35px;
+    margin-bottom: 40px;
+}
+
+.footer-brand .logo {
+    color: #f49ab9;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.footer-grid p {
+    color: #c4b9c8;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.footer-grid h3 {
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin: 12px 0;
+    color: #c4b9c8;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #f49ab9;
+}
+
+.social-icons {
+    display: flex;
+    gap: 13px;
+    margin-top: 20px;
+}
+
+.social-icons a {
+    background: #514257;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    background: var(--pink);
+}
+
+.copyright {
+    text-align: center;
+    border-top: 1px solid #514257;
+    padding-top: 22px;
+    color: #c4b9c8;
+    font-size: 13px;
+}
+
+/* CART SIDEBAR */
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    z-index: 200;
+    display: none;
+}
+
+.overlay.show {
+    display: block;
+}
+
+.cart-sidebar {
+    position: fixed;
+    right: -450px;
+    top: 0;
+    height: 100%;
+    width: min(420px,100%);
+    background: white;
+    z-index: 201;
+    padding: 25px;
+    transition: .4s;
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-sidebar.show {
+    right: 0;
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-items {
+    flex: 1;
+    overflow-y: auto;
+    padding: 15px 0;
+}
+
+.cart-item {
+    display: flex;
+    gap: 13px;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.cart-item img {
+    width: 75px;
+    height: 75px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    font-size: 14px;
+}
+
+.cart-item-info p {
+    color: var(--dark-pink);
+    font-weight: bold;
+    margin: 6px 0;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity button {
+    background: #f7e9ef;
+    padding: 4px 9px;
+    border-radius: 5px;
+}
+
+.remove-btn {
+    color: #e45b76;
+    background: transparent;
+    font-size: 17px;
+}
+
+.cart-footer {
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.checkout-btn {
+    width: 100%;
+}
+
+/* MODALS */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    background: rgba(0,0,0,.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-content {
+    background: white;
+    padding: 30px;
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 20px;
+    position: relative;
+    animation: slideUp .3s;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 18px;
+    background: transparent;
+    font-size: 22px;
+    z-index: 2;
+}
+
+.quick-view {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.quick-view img {
+    height: 300px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 13px;
+}
+
+.quick-view p {
+    color: var(--muted);
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.checkout-form {
+    display: grid;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+    width: 100%;
+    border: 1px solid #ddd;
+    padding: 13px;
+    border-radius: 9px;
+}
+
+.checkout-form label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.empty-message {
+    text-align: center;
+    padding: 55px 10px;
+    color: var(--muted);
+}
+
+.empty-message i {
+    font-size: 45px;
+    color: var(--pink);
+    margin-bottom: 15px;
+}
+
+/* TOAST */
+
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%,100px);
+    background: #342a38;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    z-index: 500;
+    transition: .4s;
+    opacity: 0;
+    text-align: center;
+    max-width: 90%;
+}
+
+.toast.show {
+    transform: translate(-50%,0);
+    opacity: 1;
+}
+
+/* FLOAT BUTTONS */
+
+.back-top,
+.support-btn {
+    position: fixed;
+    right: 23px;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: var(--dark-pink);
+    color: white;
+    z-index: 90;
+    font-size: 18px;
+    box-shadow: var(--shadow);
+}
+
+.back-top {
+    bottom: 25px;
+    display: none;
+}
+
+.support-btn {
+    bottom: 85px;
+    background: #8f79bd;
+}
+
+/* LOADER */
+
+.loader {
+    position: fixed;
+    inset: 0;
+    background: white;
+    z-index: 999;
+    display: grid;
+    place-items: center;
+    transition: .5s;
+}
+
+.loader.hide {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.loader-content {
+    text-align: center;
+    color: var(--dark-pink);
+}
+
+.loader-content i {
+    font-size: 45px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+    50% {transform:scale(1.2)}
+}
+
+/* REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: .7s;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1000px) {
+    .nav-links {
+        gap: 13px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .categories {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 22px;
+        box-shadow: var(--shadow);
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .navbar {
+        min-height: 70px;
+    }
+
+    .hero {
+        min-height: 500px;
+        background-position: 60% center;
+    }
+
+    .hero-content {
+        padding: 30px 0;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,1fr);
+        gap: 14px;
+    }
+
+    .product-image {
+        height: 190px;
+    }
+
+    .personalized {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .personalized img {
+        height: 300px;
+    }
+
+    .features {
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .reviews {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-view img {
+        height: 220px;
+    }
+}
+
+@media(max-width:480px) {
+    .container {
+        width: 92%;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-actions {
+        gap: 13px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .categories {
+        gap: 12px;
+    }
+
+    .category-card {
+        height: 155px;
+    }
+
+    .category-name {
+        left: 12px;
+        bottom: 12px;
+    }
+
+    .category-name h3 {
+        font-size: 15px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+    }
+
+    .product-image {
+        height: 155px;
+    }
+
+    .product-info {
+        padding: 12px;
+    }
+
+    .product-info h3 {
+        font-size: 13px;
+    }
+
+    .price {
+        font-size: 15px;
+    }
+
+    .shop-controls {
+        flex-direction: column;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        background: transparent;
+        gap: 10px;
+    }
+
+    .newsletter-form input {
+        background: white;
+        border-radius: 30px;
+    }
+
+    .timer {
+        gap: 7px;
+    }
+
+    .time-box {
+        padding: 10px;
+        min-width: 55px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+    <div class="loader-content">
+        <i class="fa-solid fa-gift"></i>
+        <h2>Giftora</h2>
+        <p>Preparing something special...</p>
+    </div>
+</div>
+
+<!-- ANNOUNCEMENT -->
+<div class="announcement">
+    🎁 Special Offer! Get 20% OFF on your first order. Use code WELCOME20
+</div>
+
+<!-- HEADER -->
+<header>
+    <div class="container navbar">
+
+        <a href="#home" class="logo">Gift<span>ora.</span></a>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#offers">Special Offers</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+
+            <button class="icon-btn" onclick="focusSearch()" aria-label="Search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+
+            <button class="icon-btn" onclick="showWishlist()" aria-label="Wishlist">
+                <i class="fa-regular fa-heart"></i>
+                <span class="badge" id="wishCount">0</span>
+            </button>
+
+            <button class="icon-btn" onclick="openCart()" aria-label="Shopping cart">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="badge" id="cartCount">0</span>
+            </button>
+
+            <button class="icon-btn menu-toggle" onclick="toggleMenu()" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container">
+        <div class="hero-content">
+            <span class="tag">GIVE LOVE. SHARE HAPPINESS.</span>
+
+            <h1>Make Every Moment <span class="pink">Special!</span></h1>
+
+            <p>
+                Discover the perfect gifts for every occasion.
+                Beautiful surprises, unforgettable memories
+                and little things that mean everything.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#shop" class="btn">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#categories" class="btn btn-outline">Explore Collection</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+    <div class="container">
+
+        <div class="section-title reveal">
+            <h2>Shop By <span class="pink">Categories</span></h2>
+            <p>Find the perfect surprise for every special occasion.</p>
+        </div>
+
+        <div class="categories">
+
+            <div class="category-card reveal" onclick="filterCategory('Birthday')">
+                <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=500" alt="Birthday gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-cake-candles"></i> Birthday Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Anniversary')">
+                <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=500" alt="Anniversary">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-heart"></i> Anniversary Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Wedding')">
+                <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=500" alt="Wedding gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-ring"></i> Wedding Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Valentine')">
+                <img src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=500" alt="Valentine gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-heart"></i> Valentine's Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Personalized')">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=500" alt="Personalized gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-gift"></i> Personalized Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Handmade')">
+                <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=500" alt="Handmade gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-scissors"></i> Handmade Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Return')">
+                <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=500" alt="Return gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-box"></i> Return Gifts</h3>
+                </div>
+            </div>
+
+            <div class="category-card reveal" onclick="filterCategory('Corporate')">
+                <img src="https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=500" alt="Corporate gifts">
+                <div class="category-name">
+                    <h3><i class="fa-solid fa-briefcase"></i> Corporate Gifts</h3>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- SHOP -->
+<section class="section" id="shop" style="background:#fff9fb;">
+    <div class="container">
+
+        <div class="section-title reveal">
+            <h2>Our <span class="pink">Beautiful Gifts</span></h2>
+            <p>Thoughtful gifts to make your loved ones smile.</p>
+        </div>
+
+        <div class="shop-controls">
+
+            <div class="search-box">
+                <i class="fa-solid fa-search"></i>
+                <input type="text" id="searchInput" placeholder="Search gifts...">
+            </div>
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Birthday">Birthday</option>
+                <option value="Anniversary">Anniversary</option>
+                <option value="Wedding">Wedding</option>
+                <option value="Valentine">Valentine</option>
+                <option value="Personalized">Personalized</option>
+                <option value="Handmade">Handmade</option>
+                <option value="Return">Return Gifts</option>
+                <option value="Corporate">Corporate</option>
+            </select>
+
+            <select id="sortFilter">
+                <option value="default">Sort By: Featured</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+            </select>
+
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+    </div>
+</section>
+
+<!-- SPECIAL OFFER -->
+<section class="section" id="offers">
+    <div class="container">
+        <div class="offer reveal">
+
+            <span class="pink"><i class="fa-solid fa-fire"></i> LIMITED TIME OFFER</span>
+
+            <h2>Make Someone Smile Today!</h2>
+
+            <p>Enjoy up to 40% OFF on selected gifts. Don't miss out!</p>
+
+            <div class="timer">
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>Days</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>Hours</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>Minutes</span>
+                </div>
+
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>Seconds</span>
+                </div>
+            </div>
+
+            <a href="#shop" class="btn">Shop Deals Now</a>
+
+        </div>
+    </div>
+</section>
+
+<!-- PERSONALIZED GIFTS -->
+<section class="section" id="about">
+    <div class="container">
+
+        <div class="personalized">
+
+            <div class="reveal">
+                <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=900" alt="Personalized gift collection">
+            </div>
+
+            <div class="reveal">
+
+                <span class="pink">MAKE IT PERSONAL</span>
+
+                <h2>Gifts That Tell <span class="pink">Your Story.</span></h2>
+
+                <p>
+                    Ordinary gifts are nice, but personalized gifts
+                    are unforgettable. Add a name, a photo or a
+                    special message to create something truly unique.
+                </p>
+
+                <ul class="personal-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Customized Photo Frames</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Personalized Mugs</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Name Necklaces</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Customized Cushions</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Personalized Keychains</li>
+                </ul>
+
+                <button class="btn" onclick="filterCategory('Personalized')">
+                    Customize Now <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section why-section">
+    <div class="container">
+
+        <div class="section-title reveal">
+            <h2>Why Choose <span class="pink">Giftora?</span></h2>
+            <p>We make gifting simple, special and memorable.</p>
+        </div>
+
+        <div class="features">
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Free Shipping</h3>
+                <p>Enjoy free delivery on orders above ₹999.</p>
+            </div>
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-gift"></i>
+                <h3>Premium Quality</h3>
+                <p>Beautifully selected gifts made with love.</p>
+            </div>
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Secure Payments</h3>
+                <p>Your shopping experience is our priority.</p>
+            </div>
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-rotate-left"></i>
+                <h3>Easy Returns</h3>
+                <p>Simple return assistance for eligible orders.</p>
+            </div>
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-clock"></i>
+                <h3>Fast Delivery</h3>
+                <p>Get your surprises delivered on time.</p>
+            </div>
+
+            <div class="feature reveal">
+                <i class="fa-solid fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>We're always here to help you.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="section">
+    <div class="container">
+
+        <div class="section-title reveal">
+            <h2>Happy <span class="pink">Customers</span></h2>
+            <p>Love and happiness shared by our customers.</p>
+        </div>
+
+        <div class="reviews">
+
+            <div class="review-card reveal">
+                <div class="review-user">
+                    <img src="https://i.pravatar.cc/100?img=47" alt="Customer">
+                    <div>
+                        <h4>Priya Sharma</h4>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+                <p>"Absolutely loved the packaging! The gift was beautiful and arrived perfectly. Will definitely order again!"</p>
+            </div>
+
+            <div class="review-card reveal">
+                <div class="review-user">
+                    <img src="https://i.pravatar.cc/100?img=12" alt="Customer">
+                    <div>
+                        <h4>Rahul Verma</h4>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+                <p>"I ordered a personalized gift for my sister. The quality was amazing and she absolutely loved it!"</p>
+            </div>
+
+            <div class="review-card reveal">
+                <div class="review-user">
+                    <img src="https://i.pravatar.cc/100?img=44" alt="Customer">
+                    <div>
+                        <h4>Ananya Reddy</h4>
+                        <div class="rating">★★★★★</div>
+                    </div>
+                </div>
+                <p>"Beautiful collection, affordable prices and great service. Giftora is now my favourite gift shop!"</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section">
+    <div class="container">
+        <div class="newsletter reveal">
+
+            <h2>Stay in the <span class="pink">Gift Loop!</span></h2>
+
+            <p>Subscribe to receive exclusive offers, gift ideas and special discounts.</p>
+
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe <i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+
+            <div id="newsletterMessage"></div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+    <div class="container">
+
+        <div class="footer-grid">
+
+            <div class="footer-brand">
+                <a href="#home" class="logo">Giftora.</a>
+
+                <p>
+                    Bringing happiness closer, one gift at a time.
+                    Find beautiful gifts for every occasion and
+                    create memories that last forever.
+                </p>
+
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#offers">Special Offers</a></li>
+                    <li><a href="#about">About Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Customer Care</h3>
+                <ul class="footer-links">
+                    <li><a href="#">My Account</a></li>
+                    <li><a href="#">Shipping Policy</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-envelope"></i> hello@giftora.com</li>
+                    <li><i class="fa-solid fa-phone"></i> +91 98765 43210</li>
+                    <li><i class="fa-solid fa-location-dot"></i> Hyderabad, India</li>
+                </ul>
+
+                <h3 style="margin-top:20px;">We Accept</h3>
+                <p style="font-size:24px;">
+                    <i class="fa-brands fa-cc-visa"></i>
+                    <i class="fa-brands fa-cc-mastercard"></i>
+                    <i class="fa-brands fa-google-pay"></i>
+                </p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 Giftora. All Rights Reserved. Made with ❤️ for every special moment.
+        </div>
+
+    </div>
+</footer>
+
+<!-- CART OVERLAY -->
+<div class="overlay" id="overlay" onclick="closeCart()"></div>
+
+<!-- CART SIDEBAR -->
+<aside class="cart-sidebar" id="cartSidebar">
+
+    <div class="cart-header">
+        <h2><i class="fa-solid fa-bag-shopping pink"></i> Your Cart</h2>
+        <button onclick="closeCart()" class="icon-btn" aria-label="Close cart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total</span>
+            <span id="cartTotal">₹0</span>
+        </div>
+
+        <button class="btn checkout-btn" onclick="checkout()">
+            Proceed to Checkout <i class="fa-solid fa-arrow-right"></i>
+        </button>
+    </div>
+
+</aside>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal" id="quickModal">
+    <div class="modal-content" id="quickContent">
+        <button class="close-modal" onclick="closeModal('quickModal')" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal" id="checkoutModal">
+    <div class="modal-content">
+
+        <button class="close-modal" onclick="closeModal('checkoutModal')" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <h2 style="font-family:'Playfair Display';">Complete Your Order 🎁</h2>
+
+        <p style="color:var(--muted);margin-top:8px;">
+            Fill in your details to place a sample order.
+        </p>
+
+        <form class="checkout-form" id="checkoutForm">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number" pattern="[0-9]{10}" required>
+
+            <label>Delivery Address</label>
+            <textarea placeholder="Enter your complete address" rows="3" required></textarea>
+
+            <label>Payment Method</label>
+            <select required>
+                <option value="">Select payment method</option>
+                <option>Cash on Delivery</option>
+                <option>UPI (Demo)</option>
+                <option>Credit / Debit Card (Demo)</option>
+            </select>
+
+            <div style="display:flex;justify-content:space-between;font-weight:bold;margin-top:10px;">
+                <span>Order Total</span>
+                <span id="checkoutTotal">₹0</span>
+            </div>
+
+            <button type="submit" class="btn">Place Sample Order</button>
+
+            <small style="color:var(--muted);">
+                Demo checkout only. No actual payment will be processed.
+            </small>
+
+        </form>
+    </div>
+</div>
+
+<!-- FLOATING BUTTONS -->
+<button class="support-btn" onclick="supportMessage()" title="Customer Support">
+    <i class="fa-solid fa-headset"></i>
+</button>
+
+<button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+<div class="toast" id="toast"></div>
+
+<script>
+
+// ======================================
+// PRODUCT DATABASE
+// ======================================
+
+const products = [
+    {
+        id:1,
+        name:"Luxury Rose Gift Box",
+        price:899,
+        old:1299,
+        category:"Anniversary",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600"
+    },
+    {
+        id:2,
+        name:"Birthday Surprise Hamper",
+        price:1199,
+        old:1599,
+        category:"Birthday",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600"
+    },
+    {
+        id:3,
+        name:"Personalized Photo Frame",
+        price:599,
+        old:799,
+        category:"Personalized",
+        rating:4,
+        image:"https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=600"
+    },
+    {
+        id:4,
+        name:"Romantic Gift Set",
+        price:1499,
+        old:1999,
+        category:"Valentine",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=600"
+    },
+    {
+        id:5,
+        name:"Handmade Flower Bouquet",
+        price:749,
+        old:999,
+        category:"Handmade",
+        rating:4,
+        image:"https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600"
+    },
+    {
+        id:6,
+        name:"Elegant Wedding Hamper",
+        price:1899,
+        old:2499,
+        category:"Wedding",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1519741497674-611481863552?w=600"
+    },
+    {
+        id:7,
+        name:"Cute Teddy Bear",
+        price:499,
+        old:699,
+        category:"Birthday",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600"
+    },
+    {
+        id:8,
+        name:"Personalized Coffee Mug",
+        price:349,
+        old:499,
+        category:"Personalized",
+        rating:4,
+        image:"https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600"
+    },
+    {
+        id:9,
+        name:"Premium Gift Basket",
+        price:1299,
+        old:1699,
+        category:"Corporate",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1513883049090-d0b7439799bf?w=600"
+    },
+    {
+        id:10,
+        name:"Artistic Handmade Gift",
+        price:699,
+        old:899,
+        category:"Handmade",
+        rating:4,
+        image:"https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=600"
+    },
+    {
+        id:11,
+        name:"Mini Return Gift Box",
+        price:299,
+        old:399,
+        category:"Return",
+        rating:4,
+        image:"https://images.unsplash.com/photo-1549465220-1a8b9238cd48?w=600"
+    },
+    {
+        id:12,
+        name:"Anniversary Memory Box",
+        price:999,
+        old:1399,
+        category:"Anniversary",
+        rating:5,
+        image:"https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600"
+    }
+];
+
+// ======================================
+// LOCAL STORAGE
+// ======================================
+
+let cart = JSON.parse(localStorage.getItem("giftoraCart")) || [];
+let wishlist = JSON.parse(localStorage.getItem("giftoraWishlist")) || [];
+
+function saveData() {
+    localStorage.setItem("giftoraCart",JSON.stringify(cart));
+    localStorage.setItem("giftoraWishlist",JSON.stringify(wishlist));
+}
+
+// ======================================
+// TOAST NOTIFICATIONS
+// ======================================
+
+function showToast(message) {
+    const toast = document.getElementById("toast");
+
+    toast.textContent = message;
+    toast.classList.add("show");
+
+    clearTimeout(window.toastTimer);
+
+    window.toastTimer = setTimeout(() => {
+        toast.classList.remove("show");
+    },2500);
+}
+
+// ======================================
+// DISPLAY PRODUCTS
+// ======================================
+
+function displayProducts(list) {
+
+    const grid = document.getElementById("productGrid");
+
+    if(!list.length) {
+        grid.innerHTML = `
+            <div class="no-products">
+                <i class="fa-solid fa-box-open fa-3x"></i>
+                <h3 style="margin-top:15px;">No Gifts Found!</h3>
+                <p>Try searching for something else.</p>
+            </div>
+        `;
+        return;
+    }
+
+    grid.innerHTML = list.map(product => {
+
+        const discount = Math.round(
+            ((product.old-product.price)/product.old)*100
+        );
+
+        return `
+        <div class="product-card reveal">
+
+            <div class="product-image">
+
+                <img src="${product.image}" alt="${product.name}" loading="lazy">
+
+                <span class="discount">${discount}% OFF</span>
+
+                <div class="product-icons">
+
+                    <button
+                        class="${wishlist.includes(product.id)?'active':''}"
+                        onclick="toggleWishlist(${product.id})"
+                        aria-label="Add to wishlist">
+                        <i class="fa-${wishlist.includes(product.id)?'solid':'regular'} fa-heart"></i>
+                    </button>
+
+                    <button onclick="quickView(${product.id})" aria-label="Quick view">
+                        <i class="fa-solid fa-eye"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <h3>${product.name}</h3>
+
+                <div class="rating">
+                    ${"★".repeat(product.rating)}${"☆".repeat(5-product.rating)}
+                    <span style="color:#999;">(${product.rating}.0)</span>
+                </div>
+
+                <div class="price">
+                    ₹${product.price}
+                    <span class="old-price">₹${product.old}</span>
+                </div>
+
+                <button class="add-btn" onclick="addToCart(${product.id})">
+                    <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+        `;
+
+    }).join("");
+
+    observeReveal();
+}
+
+// ======================================
+// SEARCH AND FILTER
+// ======================================
+
+function filterProducts() {
+
+    const search = document.getElementById("searchInput").value.toLowerCase();
+
+    const category = document.getElementById("categoryFilter").value;
+
+    const sort = document.getElementById("sortFilter").value;
+
+    let filtered = products.filter(product => {
+
+        const matchesSearch =
+            product.name.toLowerCase().includes(search) ||
+            product.category.toLowerCase().includes(search);
+
+        const matchesCategory =
+            category==="All" || product.category===category;
+
+        return matchesSearch && matchesCategory;
+
+    });
+
+    if(sort==="low") {
+        filtered.sort((a,b)=>a.price-b.price);
+    }
+
+    if(sort==="high") {
+        filtered.sort((a,b)=>b.price-a.price);
+    }
+
+    displayProducts(filtered);
+}
+
+document.getElementById("searchInput").addEventListener("input",filterProducts);
+
+document.getElementById("categoryFilter").addEventListener("change",filterProducts);
+
+document.getElementById("sortFilter").addEventListener("change",filterProducts);
+
+function filterCategory(category) {
+
+    document.getElementById("categoryFilter").value = category;
+
+    document.getElementById("searchInput").value = "";
+
+    filterProducts();
+
+    document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+
+}
+
+function focusSearch() {
+    document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+
+    setTimeout(()=>{
+        document.getElementById("searchInput").focus();
+    },500);
+}
+
+// ======================================
+// ADD TO CART
+// ======================================
+
+function addToCart(id) {
+
+    const existing = cart.find(item=>item.id===id);
+
+    if(existing) {
+        existing.quantity++;
+    } else {
+        cart.push({id:id,quantity:1});
+    }
+
+    saveData();
+    updateCart();
+
+    showToast("🎁 Added to your shopping cart!");
+}
+
+// ======================================
+// UPDATE CART
+// ======================================
+
+function updateCart() {
+
+    const count = cart.reduce((sum,item)=>sum+item.quantity,0);
+
+    document.getElementById("cartCount").textContent = count;
+
+    const container = document.getElementById("cartItems");
+
+    let total = 0;
+
+    if(cart.length===0) {
+
+        container.innerHTML = `
+            <div class="empty-message">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <h3>Your Cart is Empty!</h3>
+                <p>Discover beautiful gifts and add something special.</p>
+            </div>
+        `;
+
+    } else {
+
+        container.innerHTML = cart.map(item=>{
+
+            const product = products.find(p=>p.id===item.id);
+
+            if(!product) return "";
+
+            total += product.price*item.quantity;
+
+            return `
+            <div class="cart-item">
+
+                <img src="${product.image}" alt="${product.name}">
+
+                <div class="cart-item-info">
+
+                    <h4>${product.name}</h4>
+
+                    <p>₹${product.price}</p>
+
+                    <div class="quantity">
+
+                        <button onclick="changeQuantity(${item.id},-1)">-</button>
+
+                        <span>${item.quantity}</span>
+
+                        <button onclick="changeQuantity(${item.id},1)">+</button>
+
+                    </div>
+
+                </div>
+
+                <button class="remove-btn"
+                    onclick="removeFromCart(${item.id})"
+                    aria-label="Remove item">
+                    <i class="fa-solid fa-trash"></i>
+                </button>
+
+            </div>
+            `;
+
+        }).join("");
+
+    }
+
+    document.getElementById("cartTotal").textContent = "₹"+total;
+
+    document.getElementById("checkoutTotal").textContent = "₹"+total;
+
+}
+
+function changeQuantity(id,change) {
+
+    const item = cart.find(p=>p.id===id);
+
+    if(!item) return;
+
+    item.quantity += change;
+
+    if(item.quantity<=0) {
+        cart = cart.filter(p=>p.id!==id);
+    }
+
+    saveData();
+    updateCart();
+
+}
+
+function removeFromCart(id) {
+
+    cart = cart.filter(item=>item.id!==id);
+
+    saveData();
+    updateCart();
+
+    showToast("Item removed from cart.");
+
+}
+
+// ======================================
+// CART SIDEBAR
+// ======================================
+
+function openCart() {
+
+    document.getElementById("cartSidebar").classList.add("show");
+
+    document.getElementById("overlay").classList.add("show");
+
+}
+
+function closeCart() {
+
+    document.getElementById("cartSidebar").classList.remove("show");
+
+    document.getElementById("overlay").classList.remove("show");
+
+}
+
+// ======================================
+// WISHLIST
+// ======================================
+
+function toggleWishlist(id) {
+
+    if(wishlist.includes(id)) {
+
+        wishlist = wishlist.filter(item=>item!==id);
+
+        showToast("Removed from wishlist.");
+
+    } else {
+
+        wishlist.push(id);
+
+        showToast("❤️ Added to your wishlist!");
+
+    }
+
+    saveData();
+
+    updateWishlist();
+
+    filterProducts();
+
+}
+
+function updateWishlist() {
+
+    document.getElementById("wishCount").textContent = wishlist.length;
+
+}
+
+function showWishlist() {
+
+    const items = products.filter(p=>wishlist.includes(p.id));
+
+    const grid = document.getElementById("productGrid");
+
+    if(items.length===0) {
+
+        grid.innerHTML = `
+            <div class="no-products">
+                <i class="fa-regular fa-heart fa-3x pink"></i>
+                <h3 style="margin-top:15px;">Your Wishlist is Empty!</h3>
+                <p>Save your favourite gifts here.</p>
+                <button class="btn" style="margin-top:20px;" onclick="filterCategory('All')">
+                    Explore Gifts
+                </button>
+            </div>
+        `;
+
+    } else {
+
+        displayProducts(items);
+
+    }
+
+    document.getElementById("shop").scrollIntoView({behavior:"smooth"});
+
+}
+
+// ======================================
+// QUICK VIEW
+// ======================================
+
+function quickView(id) {
+
+    const p = products.find(item=>item.id===id);
+
+    if(!p) return;
+
+    document.getElementById("quickContent").innerHTML = `
+
+        <button class="close-modal" onclick="closeModal('quickModal')" aria-label="Close">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="quick-view">
+
+            <img src="${p.image}" alt="${p.name}">
+
+            <div>
+
+                <span class="pink">${p.category} Gift</span>
+
+                <h2 style="font-family:'Playfair Display';margin-top:10px;">
+                    ${p.name}
+                </h2>
+
+                <div class="rating" style="margin-top:12px;">
+                    ★★★★★
+                </div>
+
+                <h2 class="pink">₹${p.price}</h2>
+
+                <p>
+                    A beautiful gift carefully selected to make
+                    every occasion special. Perfect for your
+                    loved ones and memorable celebrations.
+                </p>
+
+                <button class="btn" onclick="addToCart(${p.id})">
+                    <i class="fa-solid fa-bag-shopping"></i> Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+    `;
+
+    document.getElementById("quickModal").classList.add("show");
+
+}
+
+// ======================================
+// MODALS
+// ======================================
+
+function closeModal(id) {
+    document.getElementById(id).classList.remove("show");
+}
+
+// ======================================
+// CHECKOUT
+// ======================================
+
+function checkout() {
+
+    if(cart.length===0) {
+
+        showToast("Your cart is empty!");
+
+        return;
+
+    }
+
+    closeCart();
+
+    document.getElementById("checkoutModal").classList.add("show");
+
+}
+
+document.getElementById("checkoutForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    if(cart.length===0) {
+        showToast("Your cart is empty!");
+        closeModal("checkoutModal");
+        return;
+    }
+
+    alert(
+        "🎉 Thank you for shopping with Giftora!\n\n"+
+        "Your sample order has been placed successfully.\n"+
+        "Order Total: "+document.getElementById("cartTotal").textContent+
+        "\n\nThis is a frontend demonstration."
+    );
+
+    cart = [];
+
+    saveData();
+
+    updateCart();
+
+    this.reset();
+
+    closeModal("checkoutModal");
+
+    showToast("Your sample order was successful!");
+
+});
+
+// ======================================
+// NEWSLETTER
+// ======================================
+
+document.getElementById("newsletterForm").addEventListener("submit",function(e){
+
+    e.preventDefault();
+
+    const email = document.getElementById("newsletterEmail").value.trim();
+
+    const message = document.getElementById("newsletterMessage");
+
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+
+        message.style.color = "red";
+
+        message.textContent = "Please enter a valid email address.";
+
+        return;
+
+    }
+
+    message.style.color = "#27834a";
+
+    message.textContent = "🎉 Successfully subscribed! Welcome to Giftora.";
+
+    this.reset();
+
+});
+
+// ======================================
+// COUNTDOWN TIMER
+// ======================================
+
+// Demo offer ends 7 days after the page is first opened.
+
+let offerEnd = localStorage.getItem("giftoraOfferEnd");
+
+if(!offerEnd || Number(offerEnd)<Date.now()) {
+
+    offerEnd = Date.now()+(7*24*60*60*1000);
+
+    localStorage.setItem("giftoraOfferEnd",offerEnd);
+
+}
+
+function countdown() {
+
+    const difference = Math.max(0,Number(offerEnd)-Date.now());
+
+    const days = Math.floor(difference/(1000*60*60*24));
+
+    const hours = Math.floor((difference/(1000*60*60))%24);
+
+    const minutes = Math.floor((difference/(1000*60))%60);
+
+    const seconds = Math.floor((difference/1000)%60);
+
+    document.getElementById("days").textContent = String(days).padStart(2,"0");
+
+    document.getElementById("hours").textContent = String(hours).padStart(2,"0");
+
+    document.getElementById("minutes").textContent = String(minutes).padStart(2,"0");
+
+    document.getElementById("seconds").textContent = String(seconds).padStart(2,"0");
+
+}
+
+setInterval(countdown,1000);
+
+countdown();
+
+// ======================================
+// MOBILE MENU
+// ======================================
+
+function toggleMenu() {
+
+    document.getElementById("navLinks").classList.toggle("active");
+
+}
+
+document.querySelectorAll(".nav-links a").forEach(link=>{
+
+    link.addEventListener("click",()=>{
+
+        document.getElementById("navLinks").classList.remove("active");
+
+    });
+
+});
+
+// ======================================
+// SCROLL REVEAL
+// ======================================
+
+function observeReveal() {
+
+    const observer = new IntersectionObserver(entries=>{
+
+        entries.forEach(entry=>{
+
+            if(entry.isIntersecting) {
+
+                entry.target.classList.add("visible");
+
+                observer.unobserve(entry.target);
+
+            }
+
+        });
+
+    },{threshold:0.1});
+
+    document.querySelectorAll(".reveal:not(.visible)").forEach(element=>{
+
+        observer.observe(element);
+
+    });
+
+}
+
+observeReveal();
+
+// ======================================
+// BACK TO TOP
+// ======================================
+
+window.addEventListener("scroll",()=>{
+
+    const button = document.getElementById("backTop");
+
+    button.style.display = window.scrollY>400?"grid":"none";
+
+});
+
+// ======================================
+// CUSTOMER SUPPORT
+// ======================================
+
+function supportMessage() {
+
+    showToast("💬 Welcome to Giftora Support! Email: hello@giftora.com");
+
+}
+
+// ======================================
+// CLOSE MODALS ON OUTSIDE CLICK
+// ======================================
+
+document.querySelectorAll(".modal").forEach(modal=>{
+
+    modal.addEventListener("click",function(e){
+
+        if(e.target===this) {
+
+            this.classList.remove("show");
+
+        }
+
+    });
+
+});
+
+// ======================================
+// KEYBOARD ESCAPE
+// ======================================
+
+document.addEventListener("keydown",function(e){
+
+    if(e.key==="Escape") {
+
+        closeCart();
+
+        document.querySelectorAll(".modal").forEach(modal=>{
+
+            modal.classList.remove("show");
+
+        });
+
+    }
+
+});
+
+// ======================================
+// INITIALIZE WEBSITE
+// ======================================
+
+displayProducts(products);
+
+updateCart();
+
+updateWishlist();
+
+window.addEventListener("load",()=>{
+
+    setTimeout(()=>{
+
+        document.getElementById("loader").classList.add("hide");
+
+    },700);
+
+});
+
+</script>
+
+</body>
+</html>
